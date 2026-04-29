@@ -1,0 +1,17 @@
+.vs/
+Debug/
+Release/
+x64/
+x86/
+*.obj
+*.exe
+*.pdb
+*.ipch
+*.ilk
+*.aps
+*.vcxproj.user
+*.sqliteno-journal
+packages/
+*.zip
+*.blend1
+.DS_Store
